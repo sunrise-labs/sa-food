@@ -1,0 +1,6 @@
+[submodule "mauke-maara-kai"]
+	path = mauke-maara-kai
+	url = https://github.com/sunrise-labs/mauke-maara-kai.git
+[submodule "farmers-iot-toolkit"]
+	path = farmers-iot-toolkit
+	url = https://github.com/sunrise-labs/farmers-iot-toolkit.git
